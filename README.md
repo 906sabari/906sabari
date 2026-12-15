@@ -1,22 +1,22 @@
-\<!-- ================================================= -->
+<!-- ================================================= -->
+<!--                  PROFILE BANNER                   -->
+<!-- ================================================= -->
 
-\<!--                 PROFILE BANNER                   -->
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Sabareesan S - Developer Banner"/>
+</p>
 
-\<!-- ================================================= -->
+<h1 align="center">Hi 👋, I'm Sabareesan S.</h1>
 
-\<p align="center">   \<img src="./github-banner.png" width="100%" alt="Sabareesan S - Developer Banner"/> \</p>
+<h3 align="center">Image Processing Analyst | Fullstack Data Scientist | AI/ML Engineer</h3>
 
-\<h1 align="center">Hi 👋, I'm Sabareesan S.\</h1>
+<p align="center">
+  Building intelligent solutions through Image Processing, Data Science and Software Engineering.
+</p>
 
-\<h3 align="center">Image Processing Analyst | Fullstack Data Scientist | AI/ML Engineer\</h3>
-
-\<p align="center">
-&#x20; Building intelligent solutions through Image Processing, Data Science and Software Engineering.
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=906sabari&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=906sabari\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=906sabari&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
 
 ---
 
@@ -37,45 +37,45 @@ I'm **Sabareesan S.**, a developer and researcher passionate about building inte
 
 ### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)" alt="Python and JavaScript"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,sql" alt="Python,JavaScript and sql"/>
+</p>
 
 ### 🌐 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" alt="HTML, CSS and React"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react" alt="HTML, CSS and React"/>
+</p>
 
 ### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=flask](https://skillicons.dev/icons?i=flask)" alt="Flask"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=flask" alt="Flask"/>
+</p>
 
 ### 📊 Data Science & Analytics
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn](https://skillicons.dev/icons?i=numpy,pandas,sklearn)" alt="NumPy, Pandas and Scikit-learn"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn" alt="NumPy, Pandas and Scikit-learn"/>
+</p>
 
 ### 🤖 Computer Vision & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=opencv,pytorch,tensorflow](https://skillicons.dev/icons?i=opencv,pytorch,tensorflow)" alt="OpenCV, PyTorch and TensorFlow"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv,pytorch,tensorflow" alt="OpenCV, PyTorch and TensorFlow"/>
+</p>
 
 ### 🗄️ Database & Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode)" alt="MySQL, PostgreSQL, Git, GitHub and VS Code"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode" alt="MySQL, PostgreSQL, Git, GitHub and VS Code"/>
+</p>
 
 ### ☁️ Deployment
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=render](https://skillicons.dev/icons?i=render)" alt="Render"/>
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=render" alt="Render"/>
+</p>
 
 ---
 
@@ -127,28 +127,28 @@ An end-to-end web application designed to enhance underwater images and evaluate
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=906sabari&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=906sabari\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" alt="GitHub Statistics"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=906sabari&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=906sabari\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Most Used Languages"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=906sabari&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=906sabari&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="./banner.png" width="70%" alt="GitHub Streak"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=906sabari&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/906sabari](https://github.com/906sabari)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-&#x20; \</a>
-&#x20; \<a href="YOUR_LINKEDIN_PROFILE_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/906sabari">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<b>Let's connect, collaborate and build something extraordinary! 🚀\</b>
-\</p>
+<p align="center">
+  <b>Let's connect, collaborate and build something extraordinary! 🚀</b>
+</p>
