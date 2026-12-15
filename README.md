@@ -1,10 +1,6 @@
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Sabareesan - Developer Banner"/>
-</p>
-
 ## 👋 About Me
 
-Hi, I'm **Sabareesan S.**, a technology enthusiast and developer passionate about building intelligent, data-driven applications.
+Hi, I'm **Sabareesan S.**, a developer passionate about building intelligent, data-driven applications.
 
 I have **2 years of experience in Image Processing**, specializing in:
 
@@ -13,68 +9,64 @@ I have **2 years of experience in Image Processing**, specializing in:
 - Image Quality Assessment
 - Computer Vision Research
 
+### 🚀 What I Do
+
+- **Image Processing:** Image enhancement, restoration and color correction.
+- **Full Stack Development:** Building web applications using React, JavaScript, Python and Flask.
+- **Data Science:** Exploring data analysis, visualization and statistical insights.
+- **Machine Learning:** Implementing machine learning concepts to solve real-world problems.
 
 ## 🛠️ Tech Stack & Technologies
 
 ### 💻 Programming Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,js,sql](https://skillicons.dev/icons?i=python,js,sql)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)" />
+\</p>
 
 ### 🌐 Frontend Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs](https://skillicons.dev/icons?i=html,css,react,nextjs)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
 
 ### ⚙️ Backend Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=flask,fastapi](https://skillicons.dev/icons?i=flask,fastapi)" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flask](https://skillicons.dev/icons?i=flask)" />
 \</p>
 
 ### 📊 Data Science & Analytics
 
-\<p align="left">
+\<p>
 &#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn](https://skillicons.dev/icons?i=numpy,pandas,sklearn)" />
 \</p>
 
-### 🤖 AI / Machine Learning / Computer Vision
+### 🤖 Computer Vision & Machine Learning
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=opencv,pytorch,tensorflow](https://skillicons.dev/icons?i=opencv,pytorch,tensorflow)" />
 \</p>
 
-### 🗄️ Database & Tools
+### 🗄️ Database & Development Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode)" /> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode)" /> \</p>
 
-### ☁️ Deployment & Cloud
+### ☁️ Deployment
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=githubactions,docker](https://skillicons.dev/icons?i=githubactions,docker)" /> \</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=render](https://skillicons.dev/icons?i=render)" /> \</p>
 
-
-
-### 🚀 What I Do
-
-- **Image Processing:** Developing image enhancement and restoration solutions.
-- **Full Stack Development:** Building web applications using React, JavaScript, Python and Flask.
-- **Data Science:** Exploring data analysis, visualization, statistical insights and predictive modelling.
-- **Machine Learning:** Learning and implementing machine learning algorithms to solve real-world problems.
-
-### 🎯 Current Focus
+## 🎯 Current Focus
 
 - Building production-oriented full-stack applications.
 - Strengthening Data Analytics and Data Science skills.
 - Developing practical Machine Learning projects.
 - Exploring AI/ML applications in Computer Vision.
 
-### 🔬 Research & Publications
+## 🔬 Research & Publications
 
 - Published research in *Ocean Dynamics (Springer, 2026)*.
 - Research experience in underwater image enhancement and quality assessment.
-- Experience working with large-scale underwater image datasets.
+- Worked with large-scale underwater image datasets.
 
-### 💡 My Philosophy
+## 💡 My Philosophy
 
-> Learn continuously. Build practically. Solve real-world problems.
-
+> Learn continuously. Build practically. Solve real-world problems.\</blockquote>
