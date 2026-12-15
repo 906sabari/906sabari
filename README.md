@@ -36,3 +36,47 @@ I have **2 years of experience in Image Processing**, specializing in:
 ### 💡 My Philosophy
 
 > Learn continuously. Build practically. Solve real-world problems.
+
+## 🛠️ Tech Stack & Technologies
+
+### 💻 Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,js,sql](https://skillicons.dev/icons?i=python,js,sql)" /> \</p>
+
+### 🌐 Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs](https://skillicons.dev/icons?i=html,css,react,nextjs)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flask,fastapi](https://skillicons.dev/icons?i=flask,fastapi)" />
+\</p>
+
+### 📊 Data Science & Analytics
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn](https://skillicons.dev/icons?i=numpy,pandas,sklearn)" />
+\</p>
+
+### 🤖 AI / Machine Learning / Computer Vision
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)" />
+\</p>
+
+### 🗄️ Database & Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,git,github,vscode)" />
+\</p>
+
+### ☁️ Deployment & Cloud
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=githubactions,docker,render](https://skillicons.dev/icons?i=githubactions,docker,render)" />
+\</p>
+
+
